@@ -6,7 +6,8 @@ int main() {
     printf("Ingrese el radio del circulo: ");
     scanf("%f", &radio);
 
-    printf("El diametro del circulo es: %f\n", 2 * radio);
+    diamtr = 2 * radio;
+    printf("El diametro del circulo es: %f\n", diamtr);
 
     printf("La circunferencia usando el radio es: %f\n", 2 * pi * radio);
     printf("La circunferencia usando el diametro es: %f\n", pi * diamtr);
