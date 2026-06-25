@@ -1,0 +1,9 @@
+#Directorio para que tome todo los ejectuable
+/capitulo2/out/
+
+#Ejecutables
+.out
+
+#Archivos objeto
+.o
+
