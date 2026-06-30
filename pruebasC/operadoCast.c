@@ -19,6 +19,10 @@ int main() {
     int j = 10, k = 3;
     printf("%d / %d = %f\n", j, k, ((float)j / k)); 
 
+
+    int o = 8, p = 3;
+    printf("%d / %d = %f\n", o, p, ((float) (o / p)));
+
     (void) printf("Hola mundo\n");
     return 0;
 }
