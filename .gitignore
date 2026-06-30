@@ -1,6 +1,9 @@
 #Directorio para que tome todo los ejectuable
 /capitulo2/out/
 
+#Directorio para no poner los out de archivos de prueba
+/pruebasC/out/
+
 #Ejecutables
 .out
 
